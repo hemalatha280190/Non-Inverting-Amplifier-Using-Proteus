@@ -11,7 +11,8 @@ To design and simulate a Non-Inverting Amplifier using μA741 in Proteus Design 
 •	CRO / Oscilloscope
 •	Connecting wires
 ## Circuit Diagram
-(Draw neatly in record OR paste Proteus circuit screenshot)
+<img width="996" height="664" alt="image" src="https://github.com/user-attachments/assets/cb0e5f38-4846-4c45-b495-e7b309e44641" />
+
 Pin Configuration:
 •	Pin 3 → Input (Non-inverting)
 •	Pin 2 → Feedback network
@@ -31,8 +32,10 @@ The output signal is amplified and remains in phase with the input signal.
 7.	Run simulation.
 8.	Observe input and output waveforms.
 ## Waveform
+<img width="1039" height="660" alt="image" src="https://github.com/user-attachments/assets/2703ed11-be6f-4ed7-8f64-838dc4735ac5" />
+
 ## Tabulation
-S.No	Vin (V)	Theoretical Gain	Theoretical Vout (V)	Practical Vout (V)
+
 ## Result
 The Non-Inverting Amplifier using μA741 Op-Amp was designed and simulated successfully.
 The voltage gain obtained is approximately 11.
@@ -43,8 +46,110 @@ The output waveform is in phase with the input waveform.
 •	Practical values are close to theoretical values.
 ## Viva Questions
 1.	What is a Non-Inverting Amplifier?
+  **A non-inverting amplifier is an op-amp circuit where the input signal is applied to the positive (+) terminal of the operational amplifier. The output is taken from the op-amp output terminal, and a feedback network (usually resistors) is connected between output and the negative (–) terminal.
+It amplifies the input signal without changing its polarity (no phase inversion).**
 2.	What is the gain formula?
+  The voltage gain of a non-inverting amplifier is:
+
+𝐴
+𝑣
+=
+1
++
+𝑅
+𝑓
+𝑅
+1
+A
+v
+	​
+
+=1+
+R
+1
+	​
+
+R
+f
+	​
+
+	​
+
+
+Where:
+
+𝑅
+𝑓
+R
+f
+	​
+
+ = feedback resistor (from output to – terminal)
+
+𝑅
+1
+R
+1
+	​
+
+ = resistor from – terminal to ground
 3.	Why is output in phase?
+  **The input is applied to the non-inverting (+) terminal, so the op-amp amplifies the signal directly.
+Because of negative feedback, the op-amp adjusts its output to keep both inputs nearly equal. Since the input is on the positive terminal, the output follows the same polarity.
+Hence, output has 0° phase shift (in phase with input).**
 4.	What happens if Rf increases?
+  From the gain formula:
+
+𝐴
+𝑣
+=
+1
++
+𝑅
+𝑓
+𝑅
+1
+A
+v
+	​
+
+=1+
+R
+1
+	​
+
+R
+f
+	​
+
+	​
+
+
+If 
+𝑅
+𝑓
+R
+f
+	​
+
+ increases:
+
+Gain increases
+
+Output voltage increases (for the same input)
+
+Amplifier becomes more sensitive
+However, very large 
+𝑅
+𝑓
+R
+f
+	​
+
+ can introduce noise and stability issues.
 5.	What is the input impedance of non-inverting amplifier?
+  **The input impedance is very high (ideally infinite), because the input is applied directly to the op-amp’s non-inverting terminal.
+In practical op-amps, it is typically in the range of megaohms to gigaohms.
+
+High input impedance ensures very little current is drawn from the source, making it suitable for weak signals.**
 
